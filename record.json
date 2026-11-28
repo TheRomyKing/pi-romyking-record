@@ -1,5 +1,5 @@
 {
- "aggiornato": "2026-11-28 23:17",
+ "aggiornato": "2026-11-29 00:17",
  "record": [
   {
    "categoria": "Tempo",
@@ -12,7 +12,7 @@
    "categoria": "Tempo",
    "nome": "Più a lungo senza morire",
    "giocatore": "RomyKing",
-   "valore": "46 min",
+   "valore": "1 ora",
    "icona": "fa-heart-pulse"
   },
   {
@@ -61,7 +61,7 @@
    "categoria": "Movimento",
    "nome": "Distanza a piedi",
    "giocatore": "RomyKing",
-   "valore": "4,5 km",
+   "valore": "4,6 km",
    "icona": "fa-person-walking"
   },
   {
@@ -96,7 +96,7 @@
    "categoria": "Movimento",
    "nome": "Salti",
    "giocatore": "RomyKing",
-   "valore": "442",
+   "valore": "447",
    "icona": "fa-arrow-up"
   },
   {
