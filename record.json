@@ -1,0 +1,198 @@
+{
+ "aggiornato": "2026-11-28 16:24",
+ "record": [
+  {
+   "categoria": "Tempo",
+   "nome": "Tempo di gioco",
+   "giocatore": "RomyKing",
+   "valore": "3 ore",
+   "icona": "fa-clock"
+  },
+  {
+   "categoria": "Tempo",
+   "nome": "Più a lungo senza morire",
+   "giocatore": "RomyKing",
+   "valore": "38 min",
+   "icona": "fa-heart-pulse"
+  },
+  {
+   "categoria": "Tempo",
+   "nome": "Tempo accovacciato",
+   "giocatore": "RomyKing",
+   "valore": "48 s",
+   "icona": "fa-user-ninja"
+  },
+  {
+   "categoria": "Combattimento",
+   "nome": "Mob uccisi (totale)",
+   "giocatore": "RomyKing",
+   "valore": "4",
+   "icona": "fa-skull"
+  },
+  {
+   "categoria": "Combattimento",
+   "nome": "Danni inflitti",
+   "giocatore": "RomyKing",
+   "valore": "38 cuori",
+   "icona": "fa-hand-fist"
+  },
+  {
+   "categoria": "Mob uccisi",
+   "nome": "Zombi uccisi",
+   "giocatore": "RomyKing",
+   "valore": "2",
+   "icona": "fa-skull"
+  },
+  {
+   "categoria": "Mob uccisi",
+   "nome": "Mucca uccisi",
+   "giocatore": "RomyKing",
+   "valore": "1",
+   "icona": "fa-paw"
+  },
+  {
+   "categoria": "Mob uccisi",
+   "nome": "Salmone uccisi",
+   "giocatore": "RomyKing",
+   "valore": "1",
+   "icona": "fa-fish"
+  },
+  {
+   "categoria": "Movimento",
+   "nome": "Distanza a piedi",
+   "giocatore": "RomyKing",
+   "valore": "4,5 km",
+   "icona": "fa-person-walking"
+  },
+  {
+   "categoria": "Movimento",
+   "nome": "Distanza di corsa",
+   "giocatore": "RomyKing",
+   "valore": "184 m",
+   "icona": "fa-person-running"
+  },
+  {
+   "categoria": "Movimento",
+   "nome": "Distanza accovacciato",
+   "giocatore": "RomyKing",
+   "valore": "6 m",
+   "icona": "fa-user-ninja"
+  },
+  {
+   "categoria": "Movimento",
+   "nome": "Distanza nuotata",
+   "giocatore": "RomyKing",
+   "valore": "92 m",
+   "icona": "fa-person-swimming"
+  },
+  {
+   "categoria": "Movimento",
+   "nome": "Distanza camminata sott'acqua",
+   "giocatore": "RomyKing",
+   "valore": "128 m",
+   "icona": "fa-water"
+  },
+  {
+   "categoria": "Movimento",
+   "nome": "Salti",
+   "giocatore": "RomyKing",
+   "valore": "442",
+   "icona": "fa-arrow-up"
+  },
+  {
+   "categoria": "Scavo e costruzione",
+   "nome": "Blocchi scavati (totale)",
+   "giocatore": "RomyKing",
+   "valore": "21",
+   "icona": "fa-cube"
+  },
+  {
+   "categoria": "Scavo e costruzione",
+   "nome": "Blocchi piazzati (totale)",
+   "giocatore": "RomyKing",
+   "valore": "6",
+   "icona": "fa-cubes"
+  },
+  {
+   "categoria": "Scavo e costruzione",
+   "nome": "Oggetti craftati (totale)",
+   "giocatore": "RomyKing",
+   "valore": "40",
+   "icona": "fa-hammer"
+  },
+  {
+   "categoria": "Scavo e costruzione",
+   "nome": "Oggetti raccolti (totale)",
+   "giocatore": "RomyKing",
+   "valore": "43",
+   "icona": "fa-hand-holding"
+  },
+  {
+   "categoria": "Scavo e costruzione",
+   "nome": "Tronchi tagliati",
+   "giocatore": "RomyKing",
+   "valore": "14",
+   "icona": "fa-tree"
+  },
+  {
+   "categoria": "Vita",
+   "nome": "Notti dormite",
+   "giocatore": "RomyKing",
+   "valore": "1",
+   "icona": "fa-bed"
+  },
+  {
+   "categoria": "Vita",
+   "nome": "Oggetti gettati",
+   "giocatore": "RomyKing",
+   "valore": "1",
+   "icona": "fa-hand"
+  },
+  {
+   "categoria": "Blocchi usati",
+   "nome": "Bauli aperti",
+   "giocatore": "RomyKing",
+   "valore": "7",
+   "icona": "fa-box-open"
+  },
+  {
+   "categoria": "Blocchi usati",
+   "nome": "Banco da lavoro usato",
+   "giocatore": "RomyKing",
+   "valore": "1",
+   "icona": "fa-box-open"
+  },
+  {
+   "categoria": "Disgrazie",
+   "nome": "Morti",
+   "giocatore": "RomyKing",
+   "valore": "1",
+   "icona": "fa-skull-crossbones",
+   "vergogna": true
+  },
+  {
+   "categoria": "Disgrazie",
+   "nome": "Danni subiti",
+   "giocatore": "RomyKing",
+   "valore": "16 cuori",
+   "icona": "fa-heart-crack",
+   "vergogna": true
+  },
+  {
+   "categoria": "Disgrazie",
+   "nome": "Distanza di caduta",
+   "giocatore": "RomyKing",
+   "valore": "2 m",
+   "icona": "fa-arrow-down",
+   "vergogna": true
+  },
+  {
+   "categoria": "Ucciso più volte da",
+   "nome": "Zombi",
+   "giocatore": "RomyKing",
+   "valore": "1",
+   "icona": "fa-skull",
+   "vergogna": true
+  }
+ ]
+}
