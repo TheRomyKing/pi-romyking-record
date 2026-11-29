@@ -1,5 +1,5 @@
 {
- "aggiornato": "2026-11-29 11:19",
+ "aggiornato": "2026-11-29 16:17",
  "record": [
   {
    "categoria": "Tempo",
@@ -61,7 +61,7 @@
    "categoria": "Movimento",
    "nome": "Distanza a piedi",
    "giocatore": "RomyKing",
-   "valore": "4,6 km",
+   "valore": "4,7 km",
    "icona": "item_iron_boots.png"
   },
   {
@@ -96,7 +96,7 @@
    "categoria": "Movimento",
    "nome": "Salti",
    "giocatore": "RomyKing",
-   "valore": "447",
+   "valore": "462",
    "icona": "mob_effect_jump_boost.png"
   },
   {
